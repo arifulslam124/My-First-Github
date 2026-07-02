@@ -1,0 +1,9 @@
+# one time for each project to strat git
+
+git init
+
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/arifulslam124/My-First-Github.git
+git push -u origin main
